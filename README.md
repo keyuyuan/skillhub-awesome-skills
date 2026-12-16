@@ -242,9 +242,9 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [agent-builder](https://www.skillhub.club/skill/shareai-lab-learn-claude-code-agent-builder) | shareAI-lab | ⭐ 45.7k | A scaffolding tool that generates working AI agent... |
 | [ai-analyzer](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-analyzer) | sickn33 | ⭐ 44.5k | AI驱动的综合健康分析系统，整合多维度健康数据、识别异常模式、预测健康风险、提供个性化建议。支持智能... |
 | [ai-wrapper-product](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-wrapper-product) | sickn33 | ⭐ 44.5k | Expert in building products that wrap AI APIs (Ope... |
+| [ai-studio-image](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-studio-image) | sickn33 | ⭐ 44.5k | Geracao de imagens humanizadas via Google AI Studi... |
 | [ai-native-cli](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-native-cli) | sickn33 | ⭐ 44.5k | Design spec with 98 rules for building CLI tools t... |
 | [ai-md](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-md) | sickn33 | ⭐ 44.5k | Convert human-written CLAUDE.md into AI-native str... |
-| [ai-studio-image](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-studio-image) | sickn33 | ⭐ 44.5k | Geracao de imagens humanizadas via Google AI Studi... |
 | [vision-sft](https://www.skillhub.club/skill/wshobson-agents-vision-sft) | wshobson | ⭐ 38.5k | Fine-tune vision-language models (VLMs) with super... |
 | [ai-readiness](https://www.skillhub.club/skill/anthropics-financial-services-ai-readiness) | anthropics | ⭐ 34.5k | Scan the portfolio for the highest-leverage AI opp... |
 | [llm-evaluation](https://www.skillhub.club/skill/davila7-claude-code-templates-llm-evaluation) | davila7 | ⭐ 30.2k | Master comprehensive evaluation strategies for LLM... |
@@ -307,8 +307,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [web-design-guidelines](https://www.skillhub.club/skill/calesthio-openmontage-web-design-guidelines-1a9e6aef3e) | calesthio | ⭐ 75.4k | Review UI code for Web Interface Guidelines compli... |
 | [image-generation](https://www.skillhub.club/skill/hkuds-nanobot-image-generation) | HKUDS | ⭐ 46.7k | Generate images and iteratively edit saved image a... |
 | [api-design-principles](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-api-design-principles) | sickn33 | ⭐ 44.5k | Master REST and GraphQL API design principles to b... |
-| [stable-diffusion-image-generation](https://www.skillhub.club/skill/davila7-claude-code-templates-multimodal-stable-diffusion) | davila7 | ⭐ 30.1k | State-of-the-art text-to-image generation with Sta... |
 | [autonomous-agent-patterns](https://www.skillhub.club/skill/davila7-claude-code-templates-autonomous-agent-patterns) | davila7 | ⭐ 30.1k | Design patterns for building autonomous coding age... |
+| [stable-diffusion-image-generation](https://www.skillhub.club/skill/davila7-claude-code-templates-multimodal-stable-diffusion) | davila7 | ⭐ 30.1k | State-of-the-art text-to-image generation with Sta... |
 | [referral-program](https://www.skillhub.club/skill/davila7-claude-code-templates-referral-program) | davila7 | ⭐ 30.1k | When the user wants to create, optimize, or analyz... |
 
 
@@ -354,8 +354,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [tailwind-config](https://www.skillhub.club/skill/makeplane-plane-tailwind-config) | makeplane | ⭐ 57.8k |  |
 | [vue](https://www.skillhub.club/skill/cypress-io-cypress-vue) | cypress-io | ⭐ 50.9k |  |
 | [vercel-react-best-practices](https://www.skillhub.club/skill/cherryhq-cherry-studio-vercel-react-best-practices) | CherryHQ | ⭐ 49.6k |  |
-| [vue-best-practices](https://www.skillhub.club/skill/moeru-ai-airi-vue-best-practices) | moeru-ai | ⭐ 47.2k | MUST be used for Vue.js tasks. Strongly recommends... |
 | [vue](https://www.skillhub.club/skill/moeru-ai-airi-vue) | moeru-ai | ⭐ 47.2k | Vue 3 Composition API, script setup macros, reacti... |
+| [vue-best-practices](https://www.skillhub.club/skill/moeru-ai-airi-vue-best-practices) | moeru-ai | ⭐ 47.2k | MUST be used for Vue.js tasks. Strongly recommends... |
 | [website](https://www.skillhub.club/skill/alibaba-page-agent-website) | alibaba | ⭐ 28.5k |  |
 
 
