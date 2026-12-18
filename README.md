@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Skills](https://img.shields.io/badge/Skills-1000-blue?style=flat-square)](https://www.skillhub.club)
 [![Stars](https://img.shields.io/badge/Total%20Stars-110060.9k-yellow?style=flat-square)](https://www.skillhub.club)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-17-green?style=flat-square)](https://www.skillhub.club)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-18-green?style=flat-square)](https://www.skillhub.club)
 
 **[English](#-about) | [中文](#-关于)**
 
@@ -36,7 +36,7 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | Total Skills | 1000 |
 | Total GitHub Stars | 110060.9k |
 | Categories | 28 |
-| Last Updated | 2026-12-17 |
+| Last Updated | 2026-12-18 |
 
 ---
 
@@ -220,8 +220,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [financial-plan](https://www.skillhub.club/skill/anthropics-financial-services-financial-plan) | anthropics | ⭐ 34.5k | Build or update a comprehensive financial plan cov... |
 | [multi_agent_collaboration](https://www.skillhub.club/skill/agentscope-ai-copaw-multi-agent-collaboration-en) | agentscope-ai | ⭐ 34.3k | Use this skill when another agent's expertise or c... |
 | [social-content-engine](https://www.skillhub.club/skill/anthropics-knowledge-work-plugins-social-content-engine-0725c282d1) | anthropics | ⭐ 33.7k | Runs the owner's content operation as a standing t... |
-| [pytorch-lightning](https://www.skillhub.club/skill/davila7-claude-code-templates-distributed-training-pytorch-lightning) | davila7 | ⭐ 30.1k | High-level PyTorch framework with Trainer class, a... |
 | [optimizing-attention-flash](https://www.skillhub.club/skill/davila7-claude-code-templates-optimization-flash-attention) | davila7 | ⭐ 30.1k | Optimizes transformer attention with Flash Attenti... |
+| [pytorch-lightning](https://www.skillhub.club/skill/davila7-claude-code-templates-distributed-training-pytorch-lightning) | davila7 | ⭐ 30.1k | High-level PyTorch framework with Trainer class, a... |
 | [llamaguard](https://www.skillhub.club/skill/davila7-claude-code-templates-safety-alignment-llamaguard) | davila7 | ⭐ 30.1k | Meta's 7-8B specialized moderation model for LLM i... |
 
 
@@ -242,9 +242,9 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [agent-builder](https://www.skillhub.club/skill/shareai-lab-learn-claude-code-agent-builder) | shareAI-lab | ⭐ 45.7k | A scaffolding tool that generates working AI agent... |
 | [ai-analyzer](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-analyzer) | sickn33 | ⭐ 44.5k | AI驱动的综合健康分析系统，整合多维度健康数据、识别异常模式、预测健康风险、提供个性化建议。支持智能... |
 | [ai-wrapper-product](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-wrapper-product) | sickn33 | ⭐ 44.5k | Expert in building products that wrap AI APIs (Ope... |
+| [ai-md](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-md) | sickn33 | ⭐ 44.5k | Convert human-written CLAUDE.md into AI-native str... |
 | [ai-studio-image](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-studio-image) | sickn33 | ⭐ 44.5k | Geracao de imagens humanizadas via Google AI Studi... |
 | [ai-native-cli](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-native-cli) | sickn33 | ⭐ 44.5k | Design spec with 98 rules for building CLI tools t... |
-| [ai-md](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-md) | sickn33 | ⭐ 44.5k | Convert human-written CLAUDE.md into AI-native str... |
 | [vision-sft](https://www.skillhub.club/skill/wshobson-agents-vision-sft) | wshobson | ⭐ 38.5k | Fine-tune vision-language models (VLMs) with super... |
 | [ai-readiness](https://www.skillhub.club/skill/anthropics-financial-services-ai-readiness) | anthropics | ⭐ 34.5k | Scan the portfolio for the highest-leverage AI opp... |
 | [llm-evaluation](https://www.skillhub.club/skill/davila7-claude-code-templates-llm-evaluation) | davila7 | ⭐ 30.2k | Master comprehensive evaluation strategies for LLM... |
@@ -354,8 +354,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [tailwind-config](https://www.skillhub.club/skill/makeplane-plane-tailwind-config) | makeplane | ⭐ 57.8k |  |
 | [vue](https://www.skillhub.club/skill/cypress-io-cypress-vue) | cypress-io | ⭐ 50.9k |  |
 | [vercel-react-best-practices](https://www.skillhub.club/skill/cherryhq-cherry-studio-vercel-react-best-practices) | CherryHQ | ⭐ 49.6k |  |
-| [vue](https://www.skillhub.club/skill/moeru-ai-airi-vue) | moeru-ai | ⭐ 47.2k | Vue 3 Composition API, script setup macros, reacti... |
 | [vue-best-practices](https://www.skillhub.club/skill/moeru-ai-airi-vue-best-practices) | moeru-ai | ⭐ 47.2k | MUST be used for Vue.js tasks. Strongly recommends... |
+| [vue](https://www.skillhub.club/skill/moeru-ai-airi-vue) | moeru-ai | ⭐ 47.2k | Vue 3 Composition API, script setup macros, reacti... |
 | [website](https://www.skillhub.club/skill/alibaba-page-agent-website) | alibaba | ⭐ 28.5k |  |
 
 
@@ -376,10 +376,10 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [ad-creative](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ad-creative) | sickn33 | ⭐ 44.5k | Create, iterate, and scale paid ad creative for Go... |
 | [pitch-deck](https://www.skillhub.club/skill/anthropics-financial-services-pitch-deck) | anthropics | ⭐ 34.5k | Populates investment banking pitch deck templates ... |
 | [analytics-tracking](https://www.skillhub.club/skill/davila7-claude-code-templates-analytics-tracking) | davila7 | ⭐ 30.1k | When the user wants to set up, improve, or audit a... |
+| [programmatic-seo](https://www.skillhub.club/skill/davila7-claude-code-templates-programmatic-seo) | davila7 | ⭐ 30.1k | When the user wants to create SEO-driven pages at ... |
 | [data-engineer](https://www.skillhub.club/skill/davila7-claude-code-templates-data-engineer) | davila7 | ⭐ 30.1k | Build scalable data pipelines, modern data warehou... |
 | [tensorboard](https://www.skillhub.club/skill/davila7-claude-code-templates-mlops-tensorboard) | davila7 | ⭐ 30.1k | Visualize training metrics, debug models with hist... |
 | [data-scientist](https://www.skillhub.club/skill/davila7-claude-code-templates-data-scientist) | davila7 | ⭐ 30.1k | Expert data scientist for advanced analytics, mach... |
-| [programmatic-seo](https://www.skillhub.club/skill/davila7-claude-code-templates-programmatic-seo) | davila7 | ⭐ 30.1k | When the user wants to create SEO-driven pages at ... |
 
 
 
@@ -667,6 +667,6 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 
 [![SkillHub](https://img.shields.io/badge/SkillHub-Visit%20Website-blue?style=for-the-badge)](https://www.skillhub.club)
 
-**Auto-generated by [SkillHub](https://www.skillhub.club)** | Updated: 2026-12-17
+**Auto-generated by [SkillHub](https://www.skillhub.club)** | Updated: 2026-12-18
 
 </div>
