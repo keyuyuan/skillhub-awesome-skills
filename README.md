@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Skills](https://img.shields.io/badge/Skills-1000-blue?style=flat-square)](https://www.skillhub.club)
 [![Stars](https://img.shields.io/badge/Total%20Stars-110060.9k-yellow?style=flat-square)](https://www.skillhub.club)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-28-green?style=flat-square)](https://www.skillhub.club)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-29-green?style=flat-square)](https://www.skillhub.club)
 
 **[English](#-about) | [中文](#-关于)**
 
@@ -36,7 +36,7 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | Total Skills | 1000 |
 | Total GitHub Stars | 110060.9k |
 | Categories | 28 |
-| Last Updated | 2026-12-28 |
+| Last Updated | 2026-12-29 |
 
 ---
 
@@ -57,8 +57,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [**node-connect**](https://www.skillhub.club/skill/openclaw-openclaw-node-connect) | openclaw | 344.3k | - | Diagnose OpenClaw node connection and pairing fail... |
 | [**openai-whisper**](https://www.skillhub.club/skill/moltbot-moltbot-openai-whisper) | moltbot | 343.7k | - | Local speech-to-text with the Whisper CLI (no API ... |
 | [**clawdhub**](https://www.skillhub.club/skill/openclaw-openclaw-clawdhub) | openclaw | 343.7k | - | Use the ClawdHub CLI to search, install, update, a... |
-| [**bluebubbles**](https://www.skillhub.club/skill/moltbot-moltbot-bluebubbles) | moltbot | 343.7k | - | Build or update the BlueBubbles external channel p... |
 | [**goplaces**](https://www.skillhub.club/skill/moltbot-moltbot-goplaces) | moltbot | 343.7k | - | Query Google Places API (New) via the goplaces CLI... |
+| [**bluebubbles**](https://www.skillhub.club/skill/moltbot-moltbot-bluebubbles) | moltbot | 343.7k | - | Build or update the BlueBubbles external channel p... |
 | [**apple-notes**](https://www.skillhub.club/skill/clawdbot-clawdbot-apple-notes) | clawdbot | 343.7k | - | This skill wraps the 'memo' CLI tool to manage App... |
 | [**bear-notes**](https://www.skillhub.club/skill/clawdbot-clawdbot-bear-notes) | clawdbot | 343.7k | - | This skill provides CLI access to Bear notes on ma... |
 | [**mcporter**](https://www.skillhub.club/skill/clawdbot-clawdbot-mcporter) | clawdbot | 343.6k | - | Use the mcporter CLI to list, configure, auth, and... |
@@ -98,8 +98,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [node-connect](https://www.skillhub.club/skill/openclaw-openclaw-node-connect) | openclaw | ⭐ 344.3k | Diagnose OpenClaw node connection and pairing fail... |
 | [openai-whisper](https://www.skillhub.club/skill/moltbot-moltbot-openai-whisper) | moltbot | ⭐ 343.7k | Local speech-to-text with the Whisper CLI (no API ... |
 | [clawdhub](https://www.skillhub.club/skill/openclaw-openclaw-clawdhub) | openclaw | ⭐ 343.7k | Use the ClawdHub CLI to search, install, update, a... |
-| [bluebubbles](https://www.skillhub.club/skill/moltbot-moltbot-bluebubbles) | moltbot | ⭐ 343.7k | Build or update the BlueBubbles external channel p... |
 | [goplaces](https://www.skillhub.club/skill/moltbot-moltbot-goplaces) | moltbot | ⭐ 343.7k | Query Google Places API (New) via the goplaces CLI... |
+| [bluebubbles](https://www.skillhub.club/skill/moltbot-moltbot-bluebubbles) | moltbot | ⭐ 343.7k | Build or update the BlueBubbles external channel p... |
 | [mcporter](https://www.skillhub.club/skill/clawdbot-clawdbot-mcporter) | clawdbot | ⭐ 343.6k | Use the mcporter CLI to list, configure, auth, and... |
 | [camsnap](https://www.skillhub.club/skill/openclaw-openclaw-camsnap) | openclaw | ⭐ 343.6k | Capture frames or clips from RTSP/ONVIF cameras. |
 | [openclaw-test-heap-leaks](https://www.skillhub.club/skill/openclaw-openclaw-openclaw-test-heap-leaks) | openclaw | ⭐ 343.6k | Investigate `pnpm test` memory growth, Vitest work... |
@@ -144,13 +144,13 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [qa-testing](https://www.skillhub.club/skill/openinterpreter-openinterpreter-qa-testing) | openinterpreter | ⭐ 67.8k | Verify your work by actually operating the app or ... |
 | [testing](https://www.skillhub.club/skill/penpot-penpot-testing) | penpot | ⭐ 58.3k | Enforce TDD workflow and testing best practices fo... |
 | [network-tools](https://www.skillhub.club/skill/cypress-io-cypress-network-tools) | cypress-io | ⭐ 50.9k |  |
+| [webpack-preprocessor](https://www.skillhub.club/skill/cypress-io-cypress-webpack-preprocessor) | cypress-io | ⭐ 50.9k |  |
 | [eslint-plugin-dev](https://www.skillhub.club/skill/cypress-io-cypress-eslint-plugin-dev) | cypress-io | ⭐ 50.9k |  |
 | [config](https://www.skillhub.club/skill/cypress-io-cypress-config) | cypress-io | ⭐ 50.9k |  |
 | [telemetry](https://www.skillhub.club/skill/cypress-io-cypress-telemetry) | cypress-io | ⭐ 50.9k |  |
 | [packherd](https://www.skillhub.club/skill/cypress-io-cypress-packherd) | cypress-io | ⭐ 50.9k |  |
 | [launchpad](https://www.skillhub.club/skill/cypress-io-cypress-launchpad) | cypress-io | ⭐ 50.9k |  |
 | [packages](https://www.skillhub.club/skill/cypress-io-cypress-packages) | cypress-io | ⭐ 50.9k |  |
-| [webpack-preprocessor](https://www.skillhub.club/skill/cypress-io-cypress-webpack-preprocessor) | cypress-io | ⭐ 50.9k |  |
 | [cherry-pr-test](https://www.skillhub.club/skill/cherryhq-cherry-studio-cherry-pr-test) | CherryHQ | ⭐ 49.6k | Test Cherry Studio PRs by resolving and checking o... |
 | [vue-testing-best-practices](https://www.skillhub.club/skill/moeru-ai-airi-vue-testing-best-practices) | moeru-ai | ⭐ 47.2k | Use for Vue.js testing. Covers Vitest, Vue Test Ut... |
 | [airflow-dag-patterns](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-airflow-dag-patterns) | sickn33 | ⭐ 44.5k | Build production Apache Airflow DAGs with best pra... |
@@ -169,8 +169,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 |-------|--------|-------|-------------|
 | [openhue](https://www.skillhub.club/skill/clawdbot-clawdbot-openhue) | clawdbot | ⭐ 343.6k | This skill provides Claude access to the OpenHue C... |
 | [agent-self-evaluation](https://www.skillhub.club/skill/affaan-m-everything-claude-code-agent-self-evaluation) | affaan-m | ⭐ 237.9k | Use after completing any non-trivial task. The age... |
-| [jira-integration](https://www.skillhub.club/skill/affaan-m-everything-claude-code-jira-integration) | affaan-m | ⭐ 237.8k | Jira チケットの取得、要件分析、チケットステータスの更新、コメントの追加、またはイシューのトラン... |
 | [laravel-plugin-discovery](https://www.skillhub.club/skill/affaan-m-everything-claude-code-laravel-plugin-discovery) | affaan-m | ⭐ 237.8k | Laravel プラグイン検出、パッケージ管理、依存関係解決、およびサービスプロバイダ統合。 |
+| [jira-integration](https://www.skillhub.club/skill/affaan-m-everything-claude-code-jira-integration) | affaan-m | ⭐ 237.8k | Jira チケットの取得、要件分析、チケットステータスの更新、コメントの追加、またはイシューのトラン... |
 | [blender-mcp](https://www.skillhub.club/skill/nousresearch-hermes-agent-blender-mcp) | NousResearch | ⭐ 226.0k | Drive Blender via the catalog blender MCP, with bp... |
 | [MCP Integration](https://www.skillhub.club/skill/anthropics-claude-code-mcp-integration) | anthropics | ⭐ 94.5k | Comprehensive guide for integrating MCP servers in... |
 | [puppeteer](https://www.skillhub.club/skill/cypress-io-cypress-puppeteer) | cypress-io | ⭐ 50.9k |  |
@@ -181,8 +181,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [vi](https://www.skillhub.club/skill/diegosouzapw-omniroute-vi) | diegosouzapw | ⭐ 39.9k |  |
 | [in](https://www.skillhub.club/skill/diegosouzapw-omniroute-in) | diegosouzapw | ⭐ 39.9k |  |
 | [hu](https://www.skillhub.club/skill/diegosouzapw-omniroute-hu) | diegosouzapw | ⭐ 39.9k |  |
-| [fi](https://www.skillhub.club/skill/diegosouzapw-omniroute-fi) | diegosouzapw | ⭐ 39.9k |  |
 | [es](https://www.skillhub.club/skill/diegosouzapw-omniroute-es) | diegosouzapw | ⭐ 39.9k |  |
+| [fi](https://www.skillhub.club/skill/diegosouzapw-omniroute-fi) | diegosouzapw | ⭐ 39.9k |  |
 | [cs](https://www.skillhub.club/skill/diegosouzapw-omniroute-cs) | diegosouzapw | ⭐ 39.9k |  |
 | [omc-doctor](https://www.skillhub.club/skill/yeachan-heo-oh-my-claudecode-omc-doctor) | Yeachan-Heo | ⭐ 38.4k | Diagnose and fix oh-my-claudecode installation iss... |
 | [configure-notifications](https://www.skillhub.club/skill/yeachan-heo-oh-my-claudecode-configure-notifications) | Yeachan-Heo | ⭐ 38.4k | Configure notification integrations (Telegram, Dis... |
@@ -248,8 +248,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [vision-sft](https://www.skillhub.club/skill/wshobson-agents-vision-sft) | wshobson | ⭐ 38.5k | Fine-tune vision-language models (VLMs) with super... |
 | [ai-readiness](https://www.skillhub.club/skill/anthropics-financial-services-ai-readiness) | anthropics | ⭐ 34.5k | Scan the portfolio for the highest-leverage AI opp... |
 | [llm-evaluation](https://www.skillhub.club/skill/davila7-claude-code-templates-llm-evaluation) | davila7 | ⭐ 30.2k | Master comprehensive evaluation strategies for LLM... |
-| [qdrant-vector-search](https://www.skillhub.club/skill/davila7-claude-code-templates-rag-qdrant) | davila7 | ⭐ 30.1k | High-performance vector similarity search engine f... |
 | [pydantic-ai](https://www.skillhub.club/skill/davila7-claude-code-templates-pydantic-ai) | davila7 | ⭐ 30.1k | Build production-ready AI agents with PydanticAI —... |
+| [qdrant-vector-search](https://www.skillhub.club/skill/davila7-claude-code-templates-rag-qdrant) | davila7 | ⭐ 30.1k | High-performance vector similarity search engine f... |
 | [langchain](https://www.skillhub.club/skill/davila7-claude-code-templates-agents-langchain) | davila7 | ⭐ 30.1k | Framework for building LLM-powered applications wi... |
 | [llm-app-patterns](https://www.skillhub.club/skill/davila7-claude-code-templates-llm-app-patterns) | davila7 | ⭐ 30.1k | Production-ready patterns for building LLM applica... |
 | [distributed-llm-pretraining-torchtitan](https://www.skillhub.club/skill/davila7-claude-code-templates-model-architecture-torchtitan) | davila7 | ⭐ 30.1k | Provides PyTorch-native distributed LLM pretrainin... |
@@ -667,6 +667,6 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 
 [![SkillHub](https://img.shields.io/badge/SkillHub-Visit%20Website-blue?style=for-the-badge)](https://www.skillhub.club)
 
-**Auto-generated by [SkillHub](https://www.skillhub.club)** | Updated: 2026-12-28
+**Auto-generated by [SkillHub](https://www.skillhub.club)** | Updated: 2026-12-29
 
 </div>
