@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Skills](https://img.shields.io/badge/Skills-1000-blue?style=flat-square)](https://www.skillhub.club)
 [![Stars](https://img.shields.io/badge/Total%20Stars-110060.9k-yellow?style=flat-square)](https://www.skillhub.club)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-29-green?style=flat-square)](https://www.skillhub.club)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-30-green?style=flat-square)](https://www.skillhub.club)
 
 **[English](#-about) | [中文](#-关于)**
 
@@ -36,7 +36,7 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | Total Skills | 1000 |
 | Total GitHub Stars | 110060.9k |
 | Categories | 28 |
-| Last Updated | 2026-12-29 |
+| Last Updated | 2026-12-30 |
 
 ---
 
@@ -45,21 +45,21 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | Skill | Author | ⭐ Stars | Rating | Description |
 |-------|--------|---------|--------|-------------|
 | [**things-mac**](https://www.skillhub.club/skill/openclaw-openclaw-things-mac) | openclaw | 344.9k | - | Manage Things 3 via the `things` CLI on macOS (add... |
-| [**openai-image-gen**](https://www.skillhub.club/skill/openclaw-openclaw-openai-image-gen) | openclaw | 344.9k | - | Batch-generate images via OpenAI Images API. Rando... |
-| [**server-methods**](https://www.skillhub.club/skill/openclaw-openclaw-server-methods) | openclaw | 344.9k | - |  |
 | [**peekaboo**](https://www.skillhub.club/skill/moltbot-moltbot-peekaboo) | moltbot | 344.9k | - | Capture and automate macOS UI with the Peekaboo CL... |
+| [**server-methods**](https://www.skillhub.club/skill/openclaw-openclaw-server-methods) | openclaw | 344.9k | - |  |
+| [**openai-image-gen**](https://www.skillhub.club/skill/openclaw-openclaw-openai-image-gen) | openclaw | 344.9k | - | Batch-generate images via OpenAI Images API. Rando... |
 | [**gifgrep**](https://www.skillhub.club/skill/moltbot-moltbot-gifgrep) | moltbot | 344.8k | - | Search GIF providers with CLI/TUI, download result... |
 | [**1password**](https://www.skillhub.club/skill/molt-bot-clawdbot-1password) | molt-bot | 344.8k | - | Set up and use 1Password CLI (op). Use when instal... |
 | [**bear-notes**](https://www.skillhub.club/skill/moltbot-moltbot-bear-notes) | moltbot | 344.8k | - | Create, search, and manage Bear notes via grizzly ... |
 | [**openclaw-release-maintainer**](https://www.skillhub.club/skill/openclaw-openclaw-openclaw-release-maintainer) | openclaw | 344.6k | - | Maintainer workflow for OpenClaw releases, prerele... |
-| [**openclaw-parallels-smoke**](https://www.skillhub.club/skill/openclaw-openclaw-openclaw-parallels-smoke) | openclaw | 344.6k | - | End-to-end Parallels smoke, upgrade, and rerun wor... |
 | [**openclaw-ghsa-maintainer**](https://www.skillhub.club/skill/openclaw-openclaw-openclaw-ghsa-maintainer) | openclaw | 344.6k | - | Maintainer workflow for OpenClaw GitHub Security A... |
+| [**openclaw-parallels-smoke**](https://www.skillhub.club/skill/openclaw-openclaw-openclaw-parallels-smoke) | openclaw | 344.6k | - | End-to-end Parallels smoke, upgrade, and rerun wor... |
 | [**node-connect**](https://www.skillhub.club/skill/openclaw-openclaw-node-connect) | openclaw | 344.3k | - | Diagnose OpenClaw node connection and pairing fail... |
 | [**openai-whisper**](https://www.skillhub.club/skill/moltbot-moltbot-openai-whisper) | moltbot | 343.7k | - | Local speech-to-text with the Whisper CLI (no API ... |
 | [**clawdhub**](https://www.skillhub.club/skill/openclaw-openclaw-clawdhub) | openclaw | 343.7k | - | Use the ClawdHub CLI to search, install, update, a... |
+| [**apple-notes**](https://www.skillhub.club/skill/clawdbot-clawdbot-apple-notes) | clawdbot | 343.7k | - | This skill wraps the 'memo' CLI tool to manage App... |
 | [**goplaces**](https://www.skillhub.club/skill/moltbot-moltbot-goplaces) | moltbot | 343.7k | - | Query Google Places API (New) via the goplaces CLI... |
 | [**bluebubbles**](https://www.skillhub.club/skill/moltbot-moltbot-bluebubbles) | moltbot | 343.7k | - | Build or update the BlueBubbles external channel p... |
-| [**apple-notes**](https://www.skillhub.club/skill/clawdbot-clawdbot-apple-notes) | clawdbot | 343.7k | - | This skill wraps the 'memo' CLI tool to manage App... |
 | [**bear-notes**](https://www.skillhub.club/skill/clawdbot-clawdbot-bear-notes) | clawdbot | 343.7k | - | This skill provides CLI access to Bear notes on ma... |
 | [**mcporter**](https://www.skillhub.club/skill/clawdbot-clawdbot-mcporter) | clawdbot | 343.6k | - | Use the mcporter CLI to list, configure, auth, and... |
 | [**camsnap**](https://www.skillhub.club/skill/openclaw-openclaw-camsnap) | openclaw | 343.6k | - | Capture frames or clips from RTSP/ONVIF cameras. |
@@ -68,12 +68,12 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [**trello**](https://www.skillhub.club/skill/molt-bot-clawdbot-trello) | molt-bot | 343.6k | - | Manage Trello boards, lists, and cards via the Tre... |
 | [**spotify-player**](https://www.skillhub.club/skill/openclaw-openclaw-spotify-player) | openclaw | 343.6k | - | Terminal Spotify playback/search via spogo (prefer... |
 | [**weather**](https://www.skillhub.club/skill/openclaw-openclaw-weather) | openclaw | 343.6k | - | Get current weather and forecasts (no API key requ... |
-| [**voice-call**](https://www.skillhub.club/skill/openclaw-openclaw-voice-call) | openclaw | 343.6k | - | Start voice calls via the OpenClaw voice-call plug... |
-| [**gog**](https://www.skillhub.club/skill/clawdbot-clawdbot-gog) | clawdbot | 343.6k | - | A CLI tool for interacting with Google Workspace s... |
-| [**notion**](https://www.skillhub.club/skill/openclaw-openclaw-notion) | openclaw | 343.6k | - | Notion API for creating and managing pages, databa... |
 | [**lobster**](https://www.skillhub.club/skill/openclaw-openclaw-lobster) | openclaw | 343.6k | - |  |
+| [**notion**](https://www.skillhub.club/skill/openclaw-openclaw-notion) | openclaw | 343.6k | - | Notion API for creating and managing pages, databa... |
+| [**gog**](https://www.skillhub.club/skill/clawdbot-clawdbot-gog) | clawdbot | 343.6k | - | A CLI tool for interacting with Google Workspace s... |
+| [**voice-call**](https://www.skillhub.club/skill/openclaw-openclaw-voice-call) | openclaw | 343.6k | - | Start voice calls via the OpenClaw voice-call plug... |
 | [**trello**](https://www.skillhub.club/skill/clawdbot-clawdbot-trello) | clawdbot | 343.6k | - | Provides curl commands to interact with Trello's R... |
-| [**nano-pdf**](https://www.skillhub.club/skill/molt-bot-clawdbot-nano-pdf) | molt-bot | 343.6k | - | Edit PDFs with natural-language instructions using... |
+| [**sherpa-onnx-tts**](https://www.skillhub.club/skill/molt-bot-clawdbot-sherpa-onnx-tts) | molt-bot | 343.6k | - | Local text-to-speech via sherpa-onnx (offline, no ... |
 
 <div align="right"><a href="https://www.skillhub.club/skills?sort=stars">View all →</a></div>
 
@@ -86,15 +86,15 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | Skill | Author | Stars | Description |
 |-------|--------|-------|-------------|
 | [things-mac](https://www.skillhub.club/skill/openclaw-openclaw-things-mac) | openclaw | ⭐ 344.9k | Manage Things 3 via the `things` CLI on macOS (add... |
-| [openai-image-gen](https://www.skillhub.club/skill/openclaw-openclaw-openai-image-gen) | openclaw | ⭐ 344.9k | Batch-generate images via OpenAI Images API. Rando... |
-| [server-methods](https://www.skillhub.club/skill/openclaw-openclaw-server-methods) | openclaw | ⭐ 344.9k |  |
 | [peekaboo](https://www.skillhub.club/skill/moltbot-moltbot-peekaboo) | moltbot | ⭐ 344.9k | Capture and automate macOS UI with the Peekaboo CL... |
+| [server-methods](https://www.skillhub.club/skill/openclaw-openclaw-server-methods) | openclaw | ⭐ 344.9k |  |
+| [openai-image-gen](https://www.skillhub.club/skill/openclaw-openclaw-openai-image-gen) | openclaw | ⭐ 344.9k | Batch-generate images via OpenAI Images API. Rando... |
 | [gifgrep](https://www.skillhub.club/skill/moltbot-moltbot-gifgrep) | moltbot | ⭐ 344.8k | Search GIF providers with CLI/TUI, download result... |
 | [1password](https://www.skillhub.club/skill/molt-bot-clawdbot-1password) | molt-bot | ⭐ 344.8k | Set up and use 1Password CLI (op). Use when instal... |
 | [bear-notes](https://www.skillhub.club/skill/moltbot-moltbot-bear-notes) | moltbot | ⭐ 344.8k | Create, search, and manage Bear notes via grizzly ... |
 | [openclaw-release-maintainer](https://www.skillhub.club/skill/openclaw-openclaw-openclaw-release-maintainer) | openclaw | ⭐ 344.6k | Maintainer workflow for OpenClaw releases, prerele... |
-| [openclaw-parallels-smoke](https://www.skillhub.club/skill/openclaw-openclaw-openclaw-parallels-smoke) | openclaw | ⭐ 344.6k | End-to-end Parallels smoke, upgrade, and rerun wor... |
 | [openclaw-ghsa-maintainer](https://www.skillhub.club/skill/openclaw-openclaw-openclaw-ghsa-maintainer) | openclaw | ⭐ 344.6k | Maintainer workflow for OpenClaw GitHub Security A... |
+| [openclaw-parallels-smoke](https://www.skillhub.club/skill/openclaw-openclaw-openclaw-parallels-smoke) | openclaw | ⭐ 344.6k | End-to-end Parallels smoke, upgrade, and rerun wor... |
 | [node-connect](https://www.skillhub.club/skill/openclaw-openclaw-node-connect) | openclaw | ⭐ 344.3k | Diagnose OpenClaw node connection and pairing fail... |
 | [openai-whisper](https://www.skillhub.club/skill/moltbot-moltbot-openai-whisper) | moltbot | ⭐ 343.7k | Local speech-to-text with the Whisper CLI (no API ... |
 | [clawdhub](https://www.skillhub.club/skill/openclaw-openclaw-clawdhub) | openclaw | ⭐ 343.7k | Use the ClawdHub CLI to search, install, update, a... |
@@ -106,14 +106,14 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [trello](https://www.skillhub.club/skill/molt-bot-clawdbot-trello) | molt-bot | ⭐ 343.6k | Manage Trello boards, lists, and cards via the Tre... |
 | [spotify-player](https://www.skillhub.club/skill/openclaw-openclaw-spotify-player) | openclaw | ⭐ 343.6k | Terminal Spotify playback/search via spogo (prefer... |
 | [weather](https://www.skillhub.club/skill/openclaw-openclaw-weather) | openclaw | ⭐ 343.6k | Get current weather and forecasts (no API key requ... |
-| [voice-call](https://www.skillhub.club/skill/openclaw-openclaw-voice-call) | openclaw | ⭐ 343.6k | Start voice calls via the OpenClaw voice-call plug... |
-| [notion](https://www.skillhub.club/skill/openclaw-openclaw-notion) | openclaw | ⭐ 343.6k | Notion API for creating and managing pages, databa... |
 | [lobster](https://www.skillhub.club/skill/openclaw-openclaw-lobster) | openclaw | ⭐ 343.6k |  |
-| [nano-pdf](https://www.skillhub.club/skill/molt-bot-clawdbot-nano-pdf) | molt-bot | ⭐ 343.6k | Edit PDFs with natural-language instructions using... |
-| [eightctl](https://www.skillhub.club/skill/molt-bot-clawdbot-eightctl) | molt-bot | ⭐ 343.6k | Control Eight Sleep pods (status, temperature, ala... |
+| [notion](https://www.skillhub.club/skill/openclaw-openclaw-notion) | openclaw | ⭐ 343.6k | Notion API for creating and managing pages, databa... |
+| [voice-call](https://www.skillhub.club/skill/openclaw-openclaw-voice-call) | openclaw | ⭐ 343.6k | Start voice calls via the OpenClaw voice-call plug... |
 | [sherpa-onnx-tts](https://www.skillhub.club/skill/molt-bot-clawdbot-sherpa-onnx-tts) | molt-bot | ⭐ 343.6k | Local text-to-speech via sherpa-onnx (offline, no ... |
-| [obsidian](https://www.skillhub.club/skill/openclaw-openclaw-obsidian) | openclaw | ⭐ 343.6k | Work with Obsidian vaults (plain Markdown notes) a... |
+| [eightctl](https://www.skillhub.club/skill/molt-bot-clawdbot-eightctl) | molt-bot | ⭐ 343.6k | Control Eight Sleep pods (status, temperature, ala... |
+| [nano-pdf](https://www.skillhub.club/skill/molt-bot-clawdbot-nano-pdf) | molt-bot | ⭐ 343.6k | Edit PDFs with natural-language instructions using... |
 | [feishu-doc](https://www.skillhub.club/skill/openclaw-openclaw-feishu-doc) | openclaw | ⭐ 343.6k | Feishu document read/write operations. Activate wh... |
+| [obsidian](https://www.skillhub.club/skill/openclaw-openclaw-obsidian) | openclaw | ⭐ 343.6k | Work with Obsidian vaults (plain Markdown notes) a... |
 | [notion](https://www.skillhub.club/skill/molt-bot-clawdbot-notion) | molt-bot | ⭐ 343.6k | Notion API for creating and managing pages, databa... |
 
 <div align="right"><a href="https://www.skillhub.club/skills?category=development">View all 768 →</a></div>
@@ -135,8 +135,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [react-testing](https://www.skillhub.club/skill/affaan-m-everything-claude-code-react-testing) | affaan-m | ⭐ 237.9k | React component testing with React Testing Library... |
 | [kotlin-testing](https://www.skillhub.club/skill/affaan-m-everything-claude-code-kotlin-testing) | affaan-m | ⭐ 237.8k | Kotlin testing patterns with Kotest, MockK, corout... |
 | [frontend-testing](https://www.skillhub.club/skill/langflow-ai-langflow-frontend-testing) | langflow-ai | ⭐ 152.9k |  |
-| [.claude](https://www.skillhub.club/skill/microsoft-powertoys-claude) | microsoft | ⭐ 137.5k | PowerToys AI contributor guidance |
 | [powertoys-verification](https://www.skillhub.club/skill/microsoft-powertoys-powertoys-verification) | microsoft | ⭐ 137.5k | Verify PowerToys behavior end-to-end with the wina... |
+| [.claude](https://www.skillhub.club/skill/microsoft-powertoys-claude) | microsoft | ⭐ 137.5k | PowerToys AI contributor guidance |
 | [playwright-dev](https://www.skillhub.club/skill/microsoft-playwright-playwright-dev) | microsoft | ⭐ 95.3k | Explains how to develop Playwright - add APIs, MCP... |
 | [github-qa-labels](https://www.skillhub.club/skill/storybookjs-storybook-github-qa-labels) | storybookjs | ⭐ 90.9k | Label GitHub issues and PRs found during QA testin... |
 | [browser-testing-with-devtools](https://www.skillhub.club/skill/addyosmani-agent-skills-browser-testing-with-devtools) | addyosmani | ⭐ 82.2k | Tests in real browsers via Chrome DevTools MCP. Us... |
@@ -144,13 +144,13 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [qa-testing](https://www.skillhub.club/skill/openinterpreter-openinterpreter-qa-testing) | openinterpreter | ⭐ 67.8k | Verify your work by actually operating the app or ... |
 | [testing](https://www.skillhub.club/skill/penpot-penpot-testing) | penpot | ⭐ 58.3k | Enforce TDD workflow and testing best practices fo... |
 | [network-tools](https://www.skillhub.club/skill/cypress-io-cypress-network-tools) | cypress-io | ⭐ 50.9k |  |
-| [webpack-preprocessor](https://www.skillhub.club/skill/cypress-io-cypress-webpack-preprocessor) | cypress-io | ⭐ 50.9k |  |
 | [eslint-plugin-dev](https://www.skillhub.club/skill/cypress-io-cypress-eslint-plugin-dev) | cypress-io | ⭐ 50.9k |  |
 | [config](https://www.skillhub.club/skill/cypress-io-cypress-config) | cypress-io | ⭐ 50.9k |  |
 | [telemetry](https://www.skillhub.club/skill/cypress-io-cypress-telemetry) | cypress-io | ⭐ 50.9k |  |
 | [packherd](https://www.skillhub.club/skill/cypress-io-cypress-packherd) | cypress-io | ⭐ 50.9k |  |
 | [launchpad](https://www.skillhub.club/skill/cypress-io-cypress-launchpad) | cypress-io | ⭐ 50.9k |  |
 | [packages](https://www.skillhub.club/skill/cypress-io-cypress-packages) | cypress-io | ⭐ 50.9k |  |
+| [webpack-preprocessor](https://www.skillhub.club/skill/cypress-io-cypress-webpack-preprocessor) | cypress-io | ⭐ 50.9k |  |
 | [cherry-pr-test](https://www.skillhub.club/skill/cherryhq-cherry-studio-cherry-pr-test) | CherryHQ | ⭐ 49.6k | Test Cherry Studio PRs by resolving and checking o... |
 | [vue-testing-best-practices](https://www.skillhub.club/skill/moeru-ai-airi-vue-testing-best-practices) | moeru-ai | ⭐ 47.2k | Use for Vue.js testing. Covers Vitest, Vue Test Ut... |
 | [airflow-dag-patterns](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-airflow-dag-patterns) | sickn33 | ⭐ 44.5k | Build production Apache Airflow DAGs with best pra... |
@@ -182,10 +182,10 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [in](https://www.skillhub.club/skill/diegosouzapw-omniroute-in) | diegosouzapw | ⭐ 39.9k |  |
 | [hu](https://www.skillhub.club/skill/diegosouzapw-omniroute-hu) | diegosouzapw | ⭐ 39.9k |  |
 | [es](https://www.skillhub.club/skill/diegosouzapw-omniroute-es) | diegosouzapw | ⭐ 39.9k |  |
-| [fi](https://www.skillhub.club/skill/diegosouzapw-omniroute-fi) | diegosouzapw | ⭐ 39.9k |  |
 | [cs](https://www.skillhub.club/skill/diegosouzapw-omniroute-cs) | diegosouzapw | ⭐ 39.9k |  |
-| [omc-doctor](https://www.skillhub.club/skill/yeachan-heo-oh-my-claudecode-omc-doctor) | Yeachan-Heo | ⭐ 38.4k | Diagnose and fix oh-my-claudecode installation iss... |
+| [fi](https://www.skillhub.club/skill/diegosouzapw-omniroute-fi) | diegosouzapw | ⭐ 39.9k |  |
 | [configure-notifications](https://www.skillhub.club/skill/yeachan-heo-oh-my-claudecode-configure-notifications) | Yeachan-Heo | ⭐ 38.4k | Configure notification integrations (Telegram, Dis... |
+| [omc-doctor](https://www.skillhub.club/skill/yeachan-heo-oh-my-claudecode-omc-doctor) | Yeachan-Heo | ⭐ 38.4k | Diagnose and fix oh-my-claudecode installation iss... |
 | [model-integration](https://www.skillhub.club/skill/huggingface-diffusers-model-integration) | huggingface | ⭐ 34.4k | Use when adding a new model or pipeline to diffuse... |
 | [build-connector](https://www.skillhub.club/skill/anthropics-knowledge-work-plugins-build-connector-516bfd9afa) | anthropics | ⭐ 33.6k | Gets Claude talking to a tool nobody built an offi... |
 | [reasonix-guide](https://www.skillhub.club/skill/esengine-deepseek-reasonix-reasonix-guide) | esengine | ⭐ 33.1k | Troubleshoot and configure Reasonix capabilities: ... |
@@ -207,8 +207,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [gog](https://www.skillhub.club/skill/clawdbot-clawdbot-gog) | clawdbot | ⭐ 343.6k | A CLI tool for interacting with Google Workspace s... |
 | [trello](https://www.skillhub.club/skill/clawdbot-clawdbot-trello) | clawdbot | ⭐ 343.6k | Provides curl commands to interact with Trello's R... |
 | [blogwatcher](https://www.skillhub.club/skill/clawdbot-clawdbot-blogwatcher) | clawdbot | ⭐ 343.6k | A command-line tool for tracking RSS/Atom feed upd... |
-| [summarize](https://www.skillhub.club/skill/clawdbot-clawdbot-summarize) | clawdbot | ⭐ 343.6k | A CLI tool that summarizes content from URLs, loca... |
 | [ordercli](https://www.skillhub.club/skill/clawdbot-clawdbot-ordercli) | clawdbot | ⭐ 343.6k | A CLI tool for Foodora that lets users check past ... |
+| [summarize](https://www.skillhub.club/skill/clawdbot-clawdbot-summarize) | clawdbot | ⭐ 343.6k | A CLI tool that summarizes content from URLs, loca... |
 | [apple-reminders](https://www.skillhub.club/skill/clawdbot-clawdbot-apple-reminders) | clawdbot | ⭐ 343.5k | This skill provides terminal access to Apple Remin... |
 | [nano-pdf](https://www.skillhub.club/skill/clawdbot-clawdbot-nano-pdf) | clawdbot | ⭐ 342.7k | This skill uses nano-pdf to edit PDF pages via nat... |
 | [inventory-demand-planning](https://www.skillhub.club/skill/affaan-m-everything-claude-code-inventory-demand-planning) | affaan-m | ⭐ 237.8k | 在庫管理、需要予測、補充戦略、およびサプライチェーン最適化。 Codified expertise ... |
@@ -221,8 +221,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [multi_agent_collaboration](https://www.skillhub.club/skill/agentscope-ai-copaw-multi-agent-collaboration-en) | agentscope-ai | ⭐ 34.3k | Use this skill when another agent's expertise or c... |
 | [social-content-engine](https://www.skillhub.club/skill/anthropics-knowledge-work-plugins-social-content-engine-0725c282d1) | anthropics | ⭐ 33.7k | Runs the owner's content operation as a standing t... |
 | [optimizing-attention-flash](https://www.skillhub.club/skill/davila7-claude-code-templates-optimization-flash-attention) | davila7 | ⭐ 30.1k | Optimizes transformer attention with Flash Attenti... |
-| [pytorch-lightning](https://www.skillhub.club/skill/davila7-claude-code-templates-distributed-training-pytorch-lightning) | davila7 | ⭐ 30.1k | High-level PyTorch framework with Trainer class, a... |
 | [llamaguard](https://www.skillhub.club/skill/davila7-claude-code-templates-safety-alignment-llamaguard) | davila7 | ⭐ 30.1k | Meta's 7-8B specialized moderation model for LLM i... |
+| [pytorch-lightning](https://www.skillhub.club/skill/davila7-claude-code-templates-distributed-training-pytorch-lightning) | davila7 | ⭐ 30.1k | High-level PyTorch framework with Trainer class, a... |
 
 
 
@@ -242,14 +242,14 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [agent-builder](https://www.skillhub.club/skill/shareai-lab-learn-claude-code-agent-builder) | shareAI-lab | ⭐ 45.7k | A scaffolding tool that generates working AI agent... |
 | [ai-analyzer](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-analyzer) | sickn33 | ⭐ 44.5k | AI驱动的综合健康分析系统，整合多维度健康数据、识别异常模式、预测健康风险、提供个性化建议。支持智能... |
 | [ai-wrapper-product](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-wrapper-product) | sickn33 | ⭐ 44.5k | Expert in building products that wrap AI APIs (Ope... |
+| [ai-native-cli](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-native-cli) | sickn33 | ⭐ 44.5k | Design spec with 98 rules for building CLI tools t... |
 | [ai-md](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-md) | sickn33 | ⭐ 44.5k | Convert human-written CLAUDE.md into AI-native str... |
 | [ai-studio-image](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-studio-image) | sickn33 | ⭐ 44.5k | Geracao de imagens humanizadas via Google AI Studi... |
-| [ai-native-cli](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ai-native-cli) | sickn33 | ⭐ 44.5k | Design spec with 98 rules for building CLI tools t... |
 | [vision-sft](https://www.skillhub.club/skill/wshobson-agents-vision-sft) | wshobson | ⭐ 38.5k | Fine-tune vision-language models (VLMs) with super... |
 | [ai-readiness](https://www.skillhub.club/skill/anthropics-financial-services-ai-readiness) | anthropics | ⭐ 34.5k | Scan the portfolio for the highest-leverage AI opp... |
 | [llm-evaluation](https://www.skillhub.club/skill/davila7-claude-code-templates-llm-evaluation) | davila7 | ⭐ 30.2k | Master comprehensive evaluation strategies for LLM... |
-| [pydantic-ai](https://www.skillhub.club/skill/davila7-claude-code-templates-pydantic-ai) | davila7 | ⭐ 30.1k | Build production-ready AI agents with PydanticAI —... |
 | [qdrant-vector-search](https://www.skillhub.club/skill/davila7-claude-code-templates-rag-qdrant) | davila7 | ⭐ 30.1k | High-performance vector similarity search engine f... |
+| [pydantic-ai](https://www.skillhub.club/skill/davila7-claude-code-templates-pydantic-ai) | davila7 | ⭐ 30.1k | Build production-ready AI agents with PydanticAI —... |
 | [langchain](https://www.skillhub.club/skill/davila7-claude-code-templates-agents-langchain) | davila7 | ⭐ 30.1k | Framework for building LLM-powered applications wi... |
 | [llm-app-patterns](https://www.skillhub.club/skill/davila7-claude-code-templates-llm-app-patterns) | davila7 | ⭐ 30.1k | Production-ready patterns for building LLM applica... |
 | [distributed-llm-pretraining-torchtitan](https://www.skillhub.club/skill/davila7-claude-code-templates-model-architecture-torchtitan) | davila7 | ⭐ 30.1k | Provides PyTorch-native distributed LLM pretrainin... |
@@ -274,8 +274,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [fastmcp](https://www.skillhub.club/skill/nousresearch-hermes-agent-fastmcp) | NousResearch | ⭐ 226.0k | Build, test, and deploy Python MCP servers. |
 | [siyuan](https://www.skillhub.club/skill/nousresearch-hermes-agent-siyuan) | NousResearch | ⭐ 225.9k | Query and edit a SiYuan knowledge base via its API... |
 | [canvas](https://www.skillhub.club/skill/nousresearch-hermes-agent-canvas) | NousResearch | ⭐ 225.9k | Fetch Canvas LMS courses and assignments via API t... |
-| [generative-ui-starter-project](https://www.skillhub.club/skill/shubhamsaboo-awesome-llm-apps-generative-ui-starter-project) | Shubhamsaboo | ⭐ 131.2k |  |
 | [chatgpt-app-builder](https://www.skillhub.club/skill/shubhamsaboo-awesome-llm-apps-chatgpt-app-builder) | Shubhamsaboo | ⭐ 131.2k | DEPRECATED: This skill has been replaced by `mcp-a... |
+| [generative-ui-starter-project](https://www.skillhub.club/skill/shubhamsaboo-awesome-llm-apps-generative-ui-starter-project) | Shubhamsaboo | ⭐ 131.2k |  |
 | [studio-mock-api-tests](https://www.skillhub.club/skill/supabase-supabase-studio-mock-api-tests) | supabase | ⭐ 107.6k | Component tests for Supabase Studio that mock API ... |
 | [music](https://www.skillhub.club/skill/calesthio-openmontage-music-37082d3e62) | calesthio | ⭐ 74.4k | Generate music using ElevenLabs Music API. Use whe... |
 | [net-stubbing](https://www.skillhub.club/skill/cypress-io-cypress-net-stubbing) | cypress-io | ⭐ 50.9k |  |
@@ -307,8 +307,8 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [web-design-guidelines](https://www.skillhub.club/skill/calesthio-openmontage-web-design-guidelines-1a9e6aef3e) | calesthio | ⭐ 75.4k | Review UI code for Web Interface Guidelines compli... |
 | [image-generation](https://www.skillhub.club/skill/hkuds-nanobot-image-generation) | HKUDS | ⭐ 46.7k | Generate images and iteratively edit saved image a... |
 | [api-design-principles](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-api-design-principles) | sickn33 | ⭐ 44.5k | Master REST and GraphQL API design principles to b... |
-| [autonomous-agent-patterns](https://www.skillhub.club/skill/davila7-claude-code-templates-autonomous-agent-patterns) | davila7 | ⭐ 30.1k | Design patterns for building autonomous coding age... |
 | [stable-diffusion-image-generation](https://www.skillhub.club/skill/davila7-claude-code-templates-multimodal-stable-diffusion) | davila7 | ⭐ 30.1k | State-of-the-art text-to-image generation with Sta... |
+| [autonomous-agent-patterns](https://www.skillhub.club/skill/davila7-claude-code-templates-autonomous-agent-patterns) | davila7 | ⭐ 30.1k | Design patterns for building autonomous coding age... |
 | [referral-program](https://www.skillhub.club/skill/davila7-claude-code-templates-referral-program) | davila7 | ⭐ 30.1k | When the user wants to create, optimize, or analyz... |
 
 
@@ -375,11 +375,11 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 | [api](https://www.skillhub.club/skill/moeru-ai-airi-api) | moeru-ai | ⭐ 47.2k |  |
 | [ad-creative](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-ad-creative) | sickn33 | ⭐ 44.5k | Create, iterate, and scale paid ad creative for Go... |
 | [pitch-deck](https://www.skillhub.club/skill/anthropics-financial-services-pitch-deck) | anthropics | ⭐ 34.5k | Populates investment banking pitch deck templates ... |
-| [analytics-tracking](https://www.skillhub.club/skill/davila7-claude-code-templates-analytics-tracking) | davila7 | ⭐ 30.1k | When the user wants to set up, improve, or audit a... |
-| [programmatic-seo](https://www.skillhub.club/skill/davila7-claude-code-templates-programmatic-seo) | davila7 | ⭐ 30.1k | When the user wants to create SEO-driven pages at ... |
 | [data-engineer](https://www.skillhub.club/skill/davila7-claude-code-templates-data-engineer) | davila7 | ⭐ 30.1k | Build scalable data pipelines, modern data warehou... |
 | [tensorboard](https://www.skillhub.club/skill/davila7-claude-code-templates-mlops-tensorboard) | davila7 | ⭐ 30.1k | Visualize training metrics, debug models with hist... |
 | [data-scientist](https://www.skillhub.club/skill/davila7-claude-code-templates-data-scientist) | davila7 | ⭐ 30.1k | Expert data scientist for advanced analytics, mach... |
+| [programmatic-seo](https://www.skillhub.club/skill/davila7-claude-code-templates-programmatic-seo) | davila7 | ⭐ 30.1k | When the user wants to create SEO-driven pages at ... |
+| [analytics-tracking](https://www.skillhub.club/skill/davila7-claude-code-templates-analytics-tracking) | davila7 | ⭐ 30.1k | When the user wants to set up, improve, or audit a... |
 
 
 
@@ -501,9 +501,9 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 
 | Skill | Author | Stars | Description |
 |-------|--------|-------|-------------|
-| [amazon-alexa](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-amazon-alexa) | sickn33 | ⭐ 44.5k | Integracao completa com Amazon Alexa para criar sk... |
 | [azure-ai-language-conversations-py](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-azure-ai-language-conversations-py) | sickn33 | ⭐ 44.5k | Implement Conversational Language Understanding (C... |
 | [aws-sst-development](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-aws-sst-development) | sickn33 | ⭐ 44.5k | SST v4 (Ion) expert for managing AWS resources as ... |
+| [amazon-alexa](https://www.skillhub.club/skill/sickn33-agentic-awesome-skills-amazon-alexa) | sickn33 | ⭐ 44.5k | Integracao completa com Amazon Alexa para criar sk... |
 | [lambda-labs-gpu-cloud](https://www.skillhub.club/skill/davila7-claude-code-templates-infrastructure-lambda-labs) | davila7 | ⭐ 30.1k | Reserved and on-demand GPU cloud instances for ML ... |
 
 
@@ -667,6 +667,6 @@ A curated collection of **1000** Claude Skills for [Claude Code](https://claude.
 
 [![SkillHub](https://img.shields.io/badge/SkillHub-Visit%20Website-blue?style=for-the-badge)](https://www.skillhub.club)
 
-**Auto-generated by [SkillHub](https://www.skillhub.club)** | Updated: 2026-12-29
+**Auto-generated by [SkillHub](https://www.skillhub.club)** | Updated: 2026-12-30
 
 </div>
